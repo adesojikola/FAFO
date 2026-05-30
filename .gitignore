@@ -23,6 +23,18 @@ Thumbs.db
 evidence_repository/
 logs/
 
+# Setup and development scripts (not needed for deployment)
+bootstrap_fafo.py
+create_dirs.py
+fafo_complete_setup.py
+init_structure.py
+setup_project.py
+fafo_master.py
+
+# Development and documentation
+scratch/
+implementation_plan.md
+
 # Build / packaging artifacts
 build/
 dist/
